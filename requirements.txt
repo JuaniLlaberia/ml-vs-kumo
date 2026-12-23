@@ -1,0 +1,7 @@
+structured-data-models==0.4.0
+lightgbm
+xgboost
+scikit-learn
+pandas
+numpy
+matplotlib
