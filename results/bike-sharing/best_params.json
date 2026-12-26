@@ -1,0 +1,94 @@
+{
+  "linear_500": {
+    "params": {},
+    "val_score": 99.2143250346651,
+    "trials": 7,
+    "tune_s": 4.588342377999879
+  },
+  "linear_5000": {
+    "params": {
+      "strength": 0.001
+    },
+    "val_score": 121.450874327594,
+    "trials": 7,
+    "tune_s": 0.36230431300009514
+  },
+  "random_forest_500": {
+    "params": {
+      "max_depth": 10,
+      "max_features": 1.0,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    },
+    "val_score": 102.32925819549709,
+    "trials": 144,
+    "tune_s": 604.711253381
+  },
+  "random_forest_5000": {
+    "params": {
+      "max_depth": 20,
+      "max_features": 0.6,
+      "min_samples_leaf": 1,
+      "n_estimators": 500
+    },
+    "val_score": 70.17939509022287,
+    "trials": 161,
+    "tune_s": 382.6758602090001
+  },
+  "xgboost_500": {
+    "params": {
+      "colsample_bytree": 0.6,
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "n_estimators": 300,
+      "reg_lambda": 1,
+      "subsample": 1.0
+    },
+    "val_score": 99.753857421875,
+    "trials": 472,
+    "tune_s": 600.6399681610001
+  },
+  "xgboost_5000": {
+    "params": {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.03,
+      "max_depth": 5,
+      "min_child_weight": 1,
+      "n_estimators": 600,
+      "reg_lambda": 0.1,
+      "subsample": 0.6
+    },
+    "val_score": 66.14202117919922,
+    "trials": 600,
+    "tune_s": 601.7115342329998
+  },
+  "lightgbm_500": {
+    "params": {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.2,
+      "min_child_samples": 5,
+      "n_estimators": 100,
+      "num_leaves": 7,
+      "reg_lambda": 1,
+      "subsample": 0.8
+    },
+    "val_score": 114.22789343889113,
+    "trials": 1289,
+    "tune_s": 600.7206560999998
+  },
+  "lightgbm_5000": {
+    "params": {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.1,
+      "min_child_samples": 50,
+      "n_estimators": 1000,
+      "num_leaves": 7,
+      "reg_lambda": 0,
+      "subsample": 0.8
+    },
+    "val_score": 64.13204957002496,
+    "trials": 1103,
+    "tune_s": 600.5312141120003
+  }
+}

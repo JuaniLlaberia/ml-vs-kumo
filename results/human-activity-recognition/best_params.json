@@ -1,0 +1,96 @@
+{
+  "linear_500": {
+    "params": {
+      "strength": 10
+    },
+    "val_score": 0.2711400988173162,
+    "trials": 7,
+    "tune_s": 17.018483374000425
+  },
+  "linear_5000": {
+    "params": {
+      "strength": 100
+    },
+    "val_score": 0.3988374101190671,
+    "trials": 7,
+    "tune_s": 33.907471869999426
+  },
+  "random_forest_500": {
+    "params": {
+      "max_depth": 20,
+      "max_features": 0.3,
+      "min_samples_leaf": 5,
+      "n_estimators": 500
+    },
+    "val_score": 0.39208200647389135,
+    "trials": 14,
+    "tune_s": 648.6537766259999
+  },
+  "random_forest_5000": {
+    "params": {
+      "max_depth": 20,
+      "max_features": 0.3,
+      "min_samples_leaf": 20,
+      "n_estimators": 500
+    },
+    "val_score": 0.41972487388476337,
+    "trials": 5,
+    "tune_s": 730.9060289290001
+  },
+  "xgboost_500": {
+    "params": {
+      "colsample_bytree": 0.6,
+      "learning_rate": 0.1,
+      "max_depth": 7,
+      "min_child_weight": 1,
+      "n_estimators": 1000,
+      "reg_lambda": 10,
+      "subsample": 0.8
+    },
+    "val_score": 0.33446987551633234,
+    "trials": 7,
+    "tune_s": 1143.7477491960008
+  },
+  "xgboost_5000": {
+    "params": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.2,
+      "max_depth": 5,
+      "min_child_weight": 5,
+      "n_estimators": 600,
+      "reg_lambda": 10,
+      "subsample": 1.0
+    },
+    "val_score": 0.4662216044916952,
+    "trials": 7,
+    "tune_s": 660.9470485299989
+  },
+  "lightgbm_500": {
+    "params": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.2,
+      "min_child_samples": 5,
+      "n_estimators": 100,
+      "num_leaves": 15,
+      "reg_lambda": 10,
+      "subsample": 0.6
+    },
+    "val_score": 0.29780548295277715,
+    "trials": 15,
+    "tune_s": 626.4728201489997
+  },
+  "lightgbm_5000": {
+    "params": {
+      "colsample_bytree": 0.6,
+      "learning_rate": 0.01,
+      "min_child_samples": 20,
+      "n_estimators": 600,
+      "num_leaves": 63,
+      "reg_lambda": 10,
+      "subsample": 1.0
+    },
+    "val_score": 0.4653140798607983,
+    "trials": 16,
+    "tune_s": 661.2292341460015
+  }
+}
