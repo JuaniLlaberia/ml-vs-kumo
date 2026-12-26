@@ -1,5 +1,7 @@
 data/
-results/
+results/*/predictions/
+results/*/*.npy
+results/*/*.npz
 .venv/
 __pycache__/
 .ipynb_checkpoints/
